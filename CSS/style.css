@@ -1,0 +1,1177 @@
+@import url('https://fonts.googleapis.com/css2?family=Assistant:wght@200..800&display=swap');
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    list-style: none;
+    text-decoration: none;
+    font-family: "Assistant", sans-serif;
+}
+
+header {
+    width: 1520.8px;
+    height: 80px;
+    position: fixed;
+    margin: auto;
+    z-index: 20;
+}
+
+.container {
+    width: 100%;
+    height: 80px;
+    background-color: white;
+    box-shadow: 0 4px 12px 0 rgba(0, 0, 0, .05);
+    top: 0;
+    left: 0;
+    display: flex;
+    align-items: center;
+    font-family: "Assistant", sans-serif;
+    margin: auto;
+}
+
+.logo {
+    width: 53px;
+    height: 36px;
+    margin-left: 4%;
+    background-image: url(https://constant.myntassets.com/web/assets/img/MyntraWebSprite_27_01_2021.png);
+    background-position: -462px 0;
+    background-size: 1404px 105px;
+}
+
+.container nav {
+    width: 535px;
+    height: 80px;
+    margin-left: 3.5%;
+}
+
+.container>nav>ul {
+    width: 100%;
+    height: 80px;
+    list-style: none;
+    display: flex;
+    color: #282c3f;
+    justify-content: space-around;
+    align-items: center;
+
+}
+
+nav>ul>li>a {
+    text-decoration: none;
+    color: inherit;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: .3px;
+}
+
+nav>ul>li>span {
+    font-size: 10px;
+    color: #ff3f6c;
+    font-weight: bold;
+    align-items: start;
+    position: relative;
+    top: -7px;
+    left: 3px;
+}
+
+.inputbox {
+    width: 34.5%;
+    height: 39px;
+    margin: 20px 20px 20px 40px;
+    display: flex;
+    background-color: #f5f5f6;
+    border-radius: 4px 4px 4px 4px;
+}
+
+.searchicon {
+    width: 40px;
+    height: 100%px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 15px;
+    color: #696e79;
+
+}
+
+.searchbar {
+    width: 95%;
+    height: 100%;
+}
+
+.searchbar>input {
+    width: 100%;
+    height: 100%;
+    padding: 8px 10px 10px;
+    background-color: inherit;
+    border: 1px solid #f5f5f6;
+    font-size: 14px;
+    color: #696e79;
+    border-radius: 4px 4px 4px 4px;
+    line-height: 24px;
+    outline: 0;
+    font-family: inherit;
+}
+
+.actions {
+    width: 194px;
+    height: 40px;
+    display: flex;
+    justify-content: center;
+    margin: 6px 0 0 13px;
+}
+
+.profile {
+    width: 64.66px;
+    height: 40px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    margin-left: -6px;
+}
+
+.profile>.title {
+    font-family: "Assistant", sans-serif;
+    font-size: 12px;
+    font-weight: bold;
+    margin-top: 4px;
+}
+
+.row1 {
+    width: 100%;
+    height: 277.21px;
+    padding: 0 60px 0 60px;
+}
+
+.row1>a>img {
+    width: 100%;
+    height: 100%;
+}
+
+.middle-section {
+    width: 100%;
+    padding-top: 100px;
+    position: relative;
+}
+
+.row2 {
+    width: 100%;
+    height: 464.2px;
+    padding: 20px 0 15px 0;
+}
+
+.row2>a>img {
+    width: 100%;
+    height: 399.2px;
+}
+
+.banner1 {
+    height: 47.6px;
+    font-size: 1.8em;
+    font-family: "Assistant", sans-serif;
+    color: #3e4152;
+    letter-spacing: .15em;
+    margin: 50px 0 60px 30px;
+    font-weight: bold;
+    max-height: 5em;
+    text-transform: uppercase;
+}
+
+.row3 {
+    width: 100%;
+    height: 464px;
+    display: flex;
+    padding: 15px 0 15px 0;
+}
+
+.row3>.innerimg {
+    width: 304.16px;
+    height: 398.83px;
+}
+
+.row3>.innerimg>a>img {
+    width: 100%;
+    height: 100%;
+}
+
+.row4 {
+    width: 100%;
+    height: 380.29px;
+    padding: 20px 0 15px 0;
+    display: flex;
+}
+
+.row4>.innerimage {
+    width: 253px;
+    height: 323.43px;
+}
+
+.row4>.innerimage>a>img {
+    height: 100%;
+    width: 100%;
+}
+
+.row5 {
+    width: 100%;
+    height: 397.56px;
+    display: flex;
+    padding: 20px 0 15px 0;
+}
+
+.row5>.innerimage {
+    width: 253.46px;
+    height: 332.76px;
+}
+
+.row5>.innerimage>a>img {
+    width: 100%;
+    height: 100%;
+}
+
+.row6 {
+    width: 100%;
+    height: 397.56px;
+    display: flex;
+    padding: 20px 0 15px 0;
+}
+
+.row6>.innerimage {
+    width: 253.46px;
+    height: 332.76px;
+}
+
+.row6>.innerimage>a>img {
+    width: 100%;
+    height: 100%;
+}
+
+.category-container {
+    width: 100%;
+    height: 1986.36px;
+    margin-top: -10px;
+}
+
+.category-container>.row {
+    width: 100%;
+    height: 331.8px;
+    display: flex;
+    justify-content: center;
+}
+
+.category-container>.row>.col {
+    width: 253.46px;
+    height: 331.8px;
+}
+
+.category-container>.row>.col>a>img {
+    height: 100%;
+    width: 100%;
+}
+
+.main {
+    margin: auto;
+    width: 1520.8px;
+}
+
+footer {
+    width: 1520.8px;
+    z-index: 10;
+}
+
+.footer-container {
+    width: 100%;
+    height: 505px;
+    position: relative;
+    top: 50px;
+    background-color: #FAFBFC;
+}
+
+.online-shopping:nth-child(1) {
+    width: 175px;
+    height: 455px;
+    padding-right: 20px;
+    position: absolute;
+    top: 47px;
+    left: 215px;
+}
+
+.online-shopping>ul>li {
+    font-size: 15px;
+    padding-bottom: 5px;
+    cursor: pointer;
+    line-height: normal;
+}
+
+.online-shopping>ul>li>a {
+    color: #696b79;
+}
+
+.online-shopping:nth-child(2) {
+    width: 162px;
+    height: 338.6px;
+    position: absolute;
+    top: 47px;
+    left: 395px;
+}
+
+.experiance-app {
+    width: 380px;
+    height: 176px;
+    position: absolute;
+    top: 46px;
+    left: 556px;
+}
+
+.experiance-app>.heading>a {
+    color: #282c3f;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.experiance-app>.heading {
+    padding-bottom: 25px;
+}
+
+.down-link {
+    width: 290px;
+    height: 46.6px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.down-link>a>img {
+    height: 42px;
+    width: 139px;
+}
+
+.icons>a>img {
+    width: 20px;
+    height: 20px;
+    margin-top: 10px;
+}
+
+.icons {
+    display: flex;
+    gap: 15px;
+    margin-top: -7px;
+}
+
+.desktop-promises {
+    width: 290px;
+    height: 140px;
+    position: absolute;
+    top: 45px;
+    right: 310px;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.desktop-section {
+    width: 290px;
+    height: 42px;
+    display: flex;
+    color: #696b79;
+    margin-bottom: 10px;
+    font-size: 16px;
+}
+
+.ori-img {
+    width: 48px;
+    height: 40px;
+    margin-right: 10px;
+}
+
+.top-list {
+    height: 20px;
+    margin-left: 20px;
+}
+
+.top-list>ul {
+    display: flex;
+    font-size: 14px;
+}
+
+.top-list>ul>li {
+    margin: 0 5px 0 5px;
+}
+
+.top2-list {
+    display: flex;
+    margin-top: 13px;
+    padding-left: 25px;
+    color: #878b94;
+
+}
+
+.top2-list>h1 {
+    font-size: 16px;
+    color: #282c3f;
+    padding-right: 5px;
+}
+
+.middle-left-section {
+    width: 252px;
+    height: 1141px;
+    padding-top: 27px;
+    position: sticky;
+    top: 0;
+    left: 0;
+}
+
+.filter {
+    font-weight: 700;
+    padding: 0 0 15px 25px;
+    border-bottom: 1px solid #e9e9ed;
+}
+
+.categories {
+    padding: 20px 0 15px 25px;
+    border-bottom: 1px solid #e9e9ed;
+}
+
+.filter-header {
+    font-weight: 700;
+    font-size: 14px;
+    margin-bottom: 18px;
+    color: #282c3f;
+    text-transform: uppercase;
+}
+
+.common-checkboxes>ul>li>input {
+    width: 16px;
+    height: 16px;
+    border: 1px solid #c3c2c9;
+    border-radius: 2px;
+    margin-right: 13px;
+}
+
+.common-checkboxes>ul>li>label {
+    color: #282c3f;
+    font-size: 14px;
+}
+
+.common-checkboxes>ul {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.common-checkboxes>ul>li {
+    display: flex;
+}
+
+.brands {
+    width: 252px;
+    height: 297.6px;
+    border-bottom: 1px solid #e9e9ed;
+    padding: 20px 0 15px 25px;
+    position: relative;
+}
+
+.b-icon {
+    width: 30px;
+    height: 30px;
+    top: 12px;
+    left: 205px;
+    background-color: #f5f5f6;
+    border-radius: 50%;
+    position: absolute;
+
+}
+
+.inner-icon {
+    width: 21px;
+    height: 21px;
+    background-image: url(https://constant.myntassets.com/web/assets/img/MyntraWebSprite_27_01_2021.png);
+    background-size: 1404px 105px;
+    background-position: -754px 0;
+    position: absolute;
+    top: 4px;
+    left: 4px;
+}
+
+.price {
+    width: 252px;
+    height: 108px;
+    border-bottom: 1px solid #e9e9ed;
+    padding: 20px 0 15px 25px;
+}
+
+.price-range {
+    position: absolute;
+}
+
+.price-range>input {
+    height: 12px;
+    width: 200px;
+}
+
+.price-value {
+    margin: 10px -4px 0 4px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.colors {
+    width: 252px;
+    height: 272px;
+    border-bottom: 1px solid #e9e9ed;
+    padding: 20px 0 15px 25px;
+}
+
+.color-circle {
+    width: 16px;
+    height: 15px;
+    border-radius: 50%;
+    margin-right: 8px;
+}
+
+.discount-range {
+    width: 252px;
+    height: 290px;
+    border-bottom: 1px solid #e9e9ed;
+    padding: 20px 0 10px 25px;
+}
+
+.colors {
+    position: relative;
+}
+
+.top-nav {
+    width: 1268px;
+    height: 59px;
+    position: relative;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.topheadings {
+    position: relative;
+}
+
+.sub-middle-sections {
+    width: 1517.6px;
+    height: 2033.6px;
+
+    display: flex;
+}
+
+.top-nav>ul {
+    display: flex;
+    margin: 10px 0 0 15px;
+}
+
+.top-nav>ul>li {
+    padding: 5px 8px 5px 10px;
+    display: flex;
+}
+
+.top-nav-icon {
+    width: 15px;
+    height: 15px;
+    background-size: 1404px 105px;
+    background-image: url(https://constant.myntassets.com/web/assets/img/MyntraWebSprite_27_01_2021.png);
+    background-position: -2679px -86px;
+    margin-left: 5px;
+}
+
+.top-nav>ul>li>label {
+    font-size: 14px;
+    color: #282c3f;
+}
+
+.sort-by {
+    width: 255px;
+    height: 38px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 14px;
+    color: #282c3f;
+    cursor: pointer;
+    position: relative;
+    border-radius: 2px;
+    background-color: #fff;
+    border: 1px solid #d4d5d9;
+    margin-top: 7px;
+}
+
+.right-images-section {
+    border-bottom: 1px solid #e9e9ed;
+    border-left: 1px solid #e9e9ed;
+    border-top: 1px solid #e9e9ed;
+    width: 1268px;
+    margin-top: 4px;
+    padding: 24px 20px 0 15px;
+}
+
+.tshirt-card {
+    width: 210px;
+    height: 359px;
+    position: relative;
+    overflow: hidden;
+    margin: 0 10px 30px 10px;
+}
+
+.tshirt-info {
+    margin-top: 12px;
+    padding: 0 10px;
+}
+
+.tshirt-info>h3 {
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 1;
+    color: #282c3f;
+    margin-bottom: 6px;
+    margin-top: -5px;
+}
+
+.tshirt-info>h4 {
+    color: #535766;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 1;
+    white-space: nowrap;
+}
+
+.tshirt-info>span {
+    font-size: 14px;
+    line-height: 15px;
+    color: #282c3f;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+.wishlist {
+    width: 100%;
+    height: 95px;
+    background-color: white;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    display: flex;
+    align-items: center;
+    padding-top: 15px;
+    flex-direction: column;
+    transition: 200ms;
+
+}
+
+.wishlist-logo {
+    width: 90%;
+    height: 30px;
+    border: 1px solid #d4d5d9;
+    border-radius: 2px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+}
+
+.wishlist-logo>h4 {
+    font-size: 13px;
+    color: #535766;
+}
+
+.wishlist>span {
+    position: relative;
+    top: 15px;
+    left: -60px;
+}
+
+.tshirt-card:hover .wishlist {
+    top: 70%;
+    left: 0;
+}
+
+.tshirt-row {
+    width: 1233px;
+    height: 359px;
+    display: flex;
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.tshirt-card:hover {
+    box-shadow: 0 4px 20px 0 rgba(0, 0, 0, .05);
+}
+
+.pdp-pdp-container {
+    width: 1520.8px;
+    padding: 80px 28px 15px;
+}
+
+.breadcrumbs-container {
+    padding: 32px 0 22px 0;
+    font-size: 15px;
+}
+
+.div.breadcrumbs-container>a {
+    color: #282c3f;
+    text-decoration: none;
+    padding-bottom: 1px;
+    border-bottom: 1px solid transparent;
+    margin: 0 3px 0 3px;
+}
+
+.for-bold {
+    font-weight: bold;
+}
+
+.pdp-details {
+    width: 1464px;
+    /* height: 2500px; */
+    display: flex;
+}
+
+.image-grid-container {
+    width: 850px;
+    height: 2283px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+.image-grid-image {
+    width: 419px;
+    height: 560px;
+    overflow: hidden;
+}
+
+.pdp-description-container {
+    width: 615px;
+    height: 100%;
+    padding-left: 30px;
+}
+
+.pdp-pice-info {
+    padding-bottom: 20px;
+}
+
+.pdp-title {
+    color: #282c3f;
+    padding: 0 20px 0 0;
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 1;
+}
+
+.pdp-name {
+    color: #535665;
+    padding: 5px 20px 14px 0;
+    font-size: 20px;
+    opacity: .8;
+    font-weight: 400;
+}
+
+.index-overallRatingContainer {
+    border-bottom: 1px solid #d4d5d9;
+}
+
+.index-overallRating {
+    margin-bottom: 12px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: fit-content;
+    height: 29px;
+    padding: 8px;
+    border: 1px solid #eaeaec;
+    border-radius: 2px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 700;
+    color: #282c3f;
+}
+
+.index-separator {
+    margin-left: 8px;
+    margin-top: -2px;
+    color: #d4d5d9;
+    width: 1px;
+}
+
+.index-ratingsCount {
+    margin-left: 8px;
+    font-weight: 400;
+    color: #535766;
+}
+
+.pdp-mrp {
+    opacity: .8;
+    font-size: 20px;
+    line-height: 1.2;
+    color: #282c3f;
+    margin-right: 12px;
+}
+
+.pdp-mrp-price {
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 1;
+    cursor: pointer;
+    margin: 15px 12px 5px 0;
+}
+
+.vatinfo {
+    color: #03a685;
+    font-weight: 700;
+    font-size: 14px;
+    display: block;
+    margin: 10px 10px 0 0;
+}
+
+.more-color {
+    color: #282c3f;
+    font-size: 16px;
+    text-transform: uppercase;
+    margin: 0 0 15px;
+    letter-spacing: .4px;
+    font-weight: bold;
+}
+
+.colors-container>a>img {
+    width: 55px;
+    margin-right: 7px;
+    margin-bottom: 12px;
+}
+
+.size-buttom-container {
+    margin: 10px 0 24px 0;
+}
+
+.size-button-header {
+    margin-bottom: 10px;
+    position: relative;
+    line-height: 1;
+}
+
+.size-button-select-size {
+    display: inline-block;
+    font-size: 16px;
+    font-weight: 700;
+}
+
+.size-button-size-chart {
+    margin-left: 30px;
+    letter-spacing: .5px;
+    color: #ff3e6c;
+    font-size: 15px;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+.size-buttons-buttonContainer {
+    width: 72px;
+    height: 48px;
+    border: 1px solid gray;
+    border-radius: 60px;
+    padding: 0 10px;
+}
+
+.size-buttons-unified-size {
+    margin: 0;
+    font-size: 14px;
+    padding: 0 8px;
+    font-weight: 700;
+    padding: 5px 20px 0 20px;
+}
+
+.size-buttons-sku-price {
+    font-size: 12px;
+    text-transform: capitalize;
+    font-weight: 400;
+    margin-top: 4px;
+    padding: 0 10px 5px 10px;
+}
+
+.size-buttons-tipAndBtnContainer {
+    display: flex;
+    gap: 10px;
+    padding-top: 13px;
+}
+
+.pdp-action-container-pdp-fixed {
+    width: 84%;
+}
+
+.pdp-add-to-bag {
+    width: 300px;
+    font-weight: 700;
+    cursor: pointer;
+    background-color: #ff3e6c;
+    border: 1px solid #ff3e6c;
+    color: #fff;
+    padding: 15px 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    border-radius: 5px;
+}
+
+.pdp-wishlist {
+    width: 225px;
+    text-align: center;
+    padding: 10px 0;
+    font-weight: 700;
+    cursor: pointer;
+    border: 1px solid #d4d5d9;
+    background-color: #fff;
+    letter-spacing: .4px;
+    color: #282c3f;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+}
+.pdp-action-container-pdp-fixed{
+    display: flex;
+    gap: 17px;
+    padding-top: 18px;
+}
+.pdp-for-border{
+    margin-top: 23px;
+    border-top: 1.5px solid rgb(234, 234, 236);
+}
+.image-grid-image:hover img{
+    transform: scale(1.02,1.02);
+}
+.for-zoom-effect{
+    transition: 300ms;
+}
+.delivery-option-icon{
+    background: url(https://constant.myntassets.com/web/assets/img/MyntraWebSprite_27_01_2021.png);
+    background-size: 1404px 105px;
+    background-position: -252px -53px;
+    width: 23px;
+    height: 22px;
+    display: inline-block;
+}
+.pincode-deliveryContainer>h4{
+    color: #282c3f;
+    font-size: 16px;
+    font-weight: 700;
+    text-transform: uppercase;
+    display: inline;
+}
+.pincode-code{
+    width: 250px;
+    border-radius: 5px;
+    border: 1px solid #d4d5d9;
+    box-shadow: 0;
+    padding: 10px;
+    font-size: 16px;
+    outline: 0;
+}
+.pincode-check{
+    position: relative;
+    margin-top: 10px;
+    font-size: 14px;
+    font-weight: 700;
+    background-color: #fff;
+    border: 0;
+    color: #ff3e6c;
+    text-transform: capitalize;
+    left: -60px;
+}
+.pincode-enterpincode{
+    font-size: 13px;
+    color: #282c3f;
+    margin: 8px 0 0;
+}
+.pincode-deliveryContainer{
+    margin-top: 30px;
+}
+.delivery-option-icon{
+    margin-left: 5px;
+}
+.pincode-deliveryContainer>form{
+    margin: 16px 0 0;
+    position: relative;
+}
+.metacontainer{
+    margin-top: 20px;
+}
+.metainfo{
+    color: #282c3f;
+    font-size: 16px;
+    padding: 5px 0;
+    position: relative;
+}
+.pdp-offer-container>h4{
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 1;
+    color: #282c3f;
+    margin-bottom: 16px;
+    text-transform: uppercase;
+}
+.pdp-labelicon{
+    width: 18px;
+    height: 22px;
+    display: inline-block;
+    vertical-align: middle;
+    margin-left: 5px;
+    padding-top: 2px;
+}
+.pdp-offers-offerTitle{
+    font-size: 16px;
+    color: #282c3f;
+    margin-bottom: 1px;
+    font-weight: bold;
+}
+.pdp-offers-price{
+    color: #ff905a;
+    font-weight: 700;
+}
+.pdp-offer-container{
+    margin: 40px 0 0;
+    padding: 0 0 20px;
+    border-bottom: 1px solid #d4d5d9;
+}
+.pdp-offers-offerDesc{
+    font-size: 16px;
+    color: #282c3f;
+    margin: 8px 0 0;
+    list-style: none;
+    width: 100%;
+    display: inline-block;
+    padding-left: 15px;
+}
+.pdp-offers-offerDesc>li{
+    list-style: disc;
+    margin-bottom: 6px;
+}
+.pdp-offers-boldText{
+    font-weight: 700;
+}
+.pdp-offers-linkButton{
+    display: inline-block;
+    font-size: 14px;
+    font-weight: 700;
+    color: #ff3f6c;
+    margin-top: 4px;
+    cursor: pointer;
+}
+.pdp-offers-offer{
+    margin-bottom: 16px;
+}
+.pdp-offers-offerTitle{
+    font-size: 16px;
+    color: #282c3f;
+    margin-bottom: 1px;
+    font: bold;
+}
+.pdp-offers-OfferDesc{
+    margin: 6px;
+    font-size: 14px;
+    padding:1px 0 0 15px;
+    margin: 0;
+}
+.pdp-offers-OfferDesc>li{
+    list-style: disc;
+}
+.pdp-offers-linkButton{
+    display: inline-block;
+    font-size: 14px;
+    font-weight: 700;
+    color: #ff3f6c;
+    margin-top: 4px;
+    cursor: pointer;
+    padding-top: 10px;
+}
+.pdp-offers-offerLikeBestPrice{
+    margin-bottom: 16px;
+}
+.pdp-offers-offerTitle{
+    padding: 7px;
+}
+.pdp-offers-descriptors-container{
+    margin-top: 30px;
+}
+.pdp-product-description-title{
+    color: #282c3f;
+    font-size: 16px;
+    margin: 0;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+.sprites-productDetailsIcon{
+    background: url(https://constant.myntassets.com/web/assets/img/MyntraWebSprite_27_01_2021.png);
+    background-size: 1404px 105px;
+    display: inline-block;
+    background-position: -231px -53px;
+    width: 21px;
+    height: 22px;
+    margin-left: 5px;
+}
+.pdp-product-description-content{
+    color: #282c3f;
+    line-height: 1.4;
+    font-size: 16px;
+    margin-top: 12px;
+    width: 84%;
+}
+.pdp-product-description-content-list{
+    color: #282c3f;
+    line-height: 1.4;
+    font-size: 16px;
+    width: 84%;
+}
+.sizefitdesc{
+    font-weight: 400;
+    margin-top: 12px;
+}
+.sizeFitDescTitle{
+    text-transform: capitalize;
+    font-weight: 700;
+    font-size: 16px;
+    border: none;
+    padding-bottom: 5px;
+}
+.pdp-sizeFitDescContent{
+    color: #282c3f;
+    line-height: 1.4;
+    font-size: 16px;
+}
+.index-sizeFitDesc{
+    margin-top: 12px;
+}
+.index-sizeFitDescTitle{
+    text-transform: capitalize;
+    font-weight: 700;
+    font-size: 16px;
+    padding-bottom: 12px;
+}
+.index-row{
+    width: 234px;
+    position: relative;
+    border-bottom: 1px solid #eaeaec;
+    margin: 0 0 12px;
+    padding-bottom: 10px;
+}
+.index-row:nth-child(odd){
+    margin-right: 58px;
+}
+.index-rowKey{
+    position: relative;
+    color: #7e818c;
+    font-size: 12px;
+    line-height: 1;
+    margin-bottom: 5px
+}
+.index-rowValue{
+    position: relative;
+    color: #282c3f;
+    font-size: 16px;
+    line-height: 1.2;
+}
+.index-table-container{
+    display: flex;
+    flex-wrap: wrap;
+}
